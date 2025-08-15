@@ -1,0 +1,19 @@
+
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "item/generated",
+    "textures": {
+      "layer0": "spellexpansion:item/voodoo_poppet_spell_book"
+    }
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "spellexpansion:item/voodoo_poppet_spell_book_model"
+    },
+    "head": {
+      "parent": "spellexpansion:item/voodoo_poppet_spell_book_lectern"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+	"parent": "minecraft:item/handheld",
+	"loader": "neoforge:item_layers",
+	"neoforge_data": {
+		"layers": {
+			"1": {
+				"block_light": 15,
+				"sky_light": 15
+			}
+		}
+	},
+	"render_types": {},
+	"textures": {
+		"layer0": "spellexpansion:item/baleful_harvester_scythe_huge",
+		"layer1": "spellexpansion:item/baleful_harvester_scythe_huge_overlay"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [22.5, -90, 0],
+			"translation": [0, 8.2, -1.25],
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [22.5, 90, 0],
+			"translation": [0, 7.7, -1],
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, -75, 0],
+			"translation": [0, 6.25, -1.25],
+			"scale": [1.3, 1.3, 1.3]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-180, 75, -180],
+			"translation": [0, 6.25, -1.25],
+			"scale": [1.3, 1.3, 1.3]
+		},
+		"ground": {
+			"translation": [0, 4.25, 0]
+		}
+	}
+}

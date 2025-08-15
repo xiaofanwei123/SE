@@ -1,0 +1,22 @@
+{
+  "item.spellexpansion.nocturne_spellbook.desc": "When a worn, this spellbook connects you with your tamed familiars, allowing you to share your magic attributes with them",
+  "item.spellexpansion.nocturne_spellbook": "Nocturne Spellbook",
+  "effect.spellexpansion.fell_groggy": "Feel Groggy",
+  "item.spellexpansion.nocturne_spellbook.desc_2": "Disturb your §eClef spell§r rhythm",
+
+  "item.spellexpansion.baleful_harvester_scythe": "Baleful Harvester Scythe",
+  "malum.effect.baleful_harvester_scythe": "Slashes Foes With Umbral Or Infernal Arcana",
+  "malum.effect.baleful_harvester_scythe_umbral": "Umbral Arcana Hits Harder And Silences Targets",
+  "malum.effect.baleful_harvester_scythe_infernal": "Infernal Arcana Ignites Targets",
+  "spell.spellexpansion.entropic_flame_bolt": "Entropic Flame Bolt",
+  "spell.spellexpansion.entropic_flame_bolt.guide": "Charges a Volley of Composite Energy",
+  "spell.spellexpansion.crimson_star_magic_circle": "Crimson Star Magic Circle",
+  "spell.spellexpansion.crimson_star_magic_circle.guide": "Rotate the Scythe in your hand and draw two Magic Circles on the ground and in the sky, fiercely striking the enemies within them",
+  "entity.spellexpansion.crimson_star_magic_circle": "Crimson Star Magic Circle",
+  "spell.spellexpansion.erosive_spread": "Erosive Spread",
+  "item.spellexpansion.voodoo_poppet_spell_book": "Voodoo Poppet Spellbook",
+  "entity.spellexpansion.voodoo_poppet": "Voodoo Poppet",
+  "spell.spellexpansion.voodoo_link": "Voodoo Link",
+  "spell.spellexpansion.voodoo_link.guide": "Summon a voodoo poppet to an enemy, and the damage and potion effects you inflict on voodoo poppet will be transferred to the enemy",
+  "ui.spellexpansion.cast_distance": "Maximum casting distance: %s"
+}

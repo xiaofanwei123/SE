@@ -1,0 +1,19 @@
+{
+    "parent": "malum:item/handheld_large",
+    "base": {
+        "parent": "spellexpansion:item/baleful_harvester_scythe_huge"
+    },
+    "loader": "neoforge:separate_transforms",
+    "perspectives": {
+        "fixed": {
+            "parent": "spellexpansion:item/baleful_harvester_scythe_gui"
+        },
+        "gui": {
+            "parent": "spellexpansion:item/baleful_harvester_scythe_gui"
+        }
+    },
+    "textures": {
+        "layer0": "spellexpansion:item/baleful_harvester_scythe"
+    }
+}
+

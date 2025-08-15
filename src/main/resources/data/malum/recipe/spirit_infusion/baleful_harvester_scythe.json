@@ -1,0 +1,44 @@
+{
+  "type": "malum:spirit_infusion",
+  "carryOverComponentData": true,
+  "extraIngredients": [
+    {
+      "count": 5,
+      "item": "malum:hallowed_gold_ingot"
+    },
+    {
+      "count": 1,
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "count": 5,
+      "item": "minecraft:carved_pumpkin"
+    }
+  ],
+  "ingredient": {
+    "count": 1,
+    "item": "irons_spellbooks:hellrazor"
+  },
+  "output": {
+    "count": 1,
+    "id": "spellexpansion:baleful_harvester_scythe"
+  },
+  "spirits": [
+    {
+      "type": "arcane",
+      "count": 32
+    },
+    {
+      "type": "wicked",
+      "count": 32
+    },
+    {
+      "type": "eldritch",
+      "count": 32
+    },
+    {
+      "type": "infernal",
+      "count": 32
+    }
+  ]
+}

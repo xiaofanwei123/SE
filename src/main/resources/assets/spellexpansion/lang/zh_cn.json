@@ -1,0 +1,22 @@
+{
+  "item.spellexpansion.nocturne_spellbook.desc": "穿戴时，这本法术书将你与你驯服的魔宠联系起来，使你所有法术属性减半然后使你的4倍法术伤害平均共享给你的魔宠",
+  "item.spellexpansion.nocturne_spellbook": "梦幻夜曲法术书",
+  "effect.spellexpansion.fell_groggy": "昏昏沉沉",
+  "item.spellexpansion.nocturne_spellbook.desc_2": "扰乱你的§e音咒法术§r的节奏",
+
+  "item.spellexpansion.baleful_harvester_scythe": "邪恶收割者",
+  "malum.effect.baleful_harvester_scythe": "使用狱火或幽影斩击",
+  "malum.effect.baleful_harvester_scythe_umbral": "幽影斩击造成更多伤害并沉默目标",
+  "malum.effect.baleful_harvester_scythe_infernal": "狱火斩击点燃目标",
+  "spell.spellexpansion.entropic_flame_bolt": "熵能火焰束",
+  "spell.spellexpansion.entropic_flame_bolt.guide": "齐射一系列融合能量束",
+  "spell.spellexpansion.crimson_star_magic_circle": "赤芒星魔法阵",
+  "spell.spellexpansion.crimson_star_magic_circle.guide": "旋转手中的镰刀，在地上和天上画出两道魔法阵，猛烈打击其中的敌人",
+  "entity.spellexpansion.crimson_star_magic_circle": "赤芒星魔法阵",
+  "spell.spellexpansion.erosive_spread": "侵蚀能量束",
+  "item.spellexpansion.voodoo_poppet_spell_book": "巫毒娃娃法术书",
+  "entity.spellexpansion.voodoo_poppet": "巫毒娃娃",
+  "spell.spellexpansion.voodoo_link": "巫毒链接",
+  "spell.spellexpansion.voodoo_link.guide": "对一个敌人召唤一个巫毒娃娃，你对巫毒娃娃造成的伤害和药水效果都将转移到敌人的身上",
+  "ui.spellexpansion.cast_distance": "施法最远距离：%s"
+}

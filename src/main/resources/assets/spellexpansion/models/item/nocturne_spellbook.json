@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "spellexpansion:item/nocturne_spellbook_model"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "spellexpansion:item/nocturne_spellbook"
+      }
+    },
+    "head": {
+      "textures": {
+        "book": "spellexpansion:item/spell_book_models/nocturne_spellbook",
+        "particle": "spellexpansion:item/spell_book_models/nocturne_spellbook"
+      },
+      "parent": "irons_spellbooks:item/template_spell_book_model_open"
+    }
+  }
+}
